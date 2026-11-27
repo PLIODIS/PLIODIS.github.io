@@ -39,6 +39,7 @@ These surfaces will form a reference database to investigate the dietary and loc
   <div class="outreach-dots"></div>
 </div>
 
+Click on the Logo for Shining3d website
 <p style="text-align: center; margin-top: 2.5rem;">
   <a href="https://www.shining3d.com/">
     <img src="/assets/images/news/Shining3D/Logo.png" alt="Shining 3D logo" style="max-width: 280px;">
