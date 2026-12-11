@@ -46,4 +46,17 @@ Thibaut Caley, Antoine Souron, Kevin T. Uno, and Gabriele A. Macho. *"Climate an
     </figcaption>
   </figure>
 
+  <figure style="width: 300px; max-width: 100%; margin: 0;">
+    <a href="/assets/images/posters/IPC7_Macho_Abstract.pdf">
+      <img src="/assets/images/posters/IPC7_Macho.jpg"
+           alt="Talk: An eco-evolutionary dynamics approach to explain early hominin diversity in southern Africa"
+           style="width: 100%; border: 1px solid #ddd;">
+    </a>
+    <figcaption>
+      <em>"An eco-evolutionary dynamics approach to explain early hominin diversity in southern Africa."</em><br>
+      Gabriele A. Macho on behalf of the PLIODIS team.<br>
+      7th International Palaeontological Congress (IPC7), Cape Town, 30 November - 3 December 2026.
+    </figcaption>
+  </figure>
+
 </div>
