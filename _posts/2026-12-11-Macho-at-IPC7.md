@@ -10,7 +10,7 @@ header:
 excerpt: "On 3 December, Prof. Gabriele Macho gave a talk at the 7th International Palaeontological Congress (IPC7) in Cape Town, presenting the PLIODIS eco-evolutionary approach to explaining early hominin diversity in southern Africa."
 ---
 
-On 3 December, PLIODIS PI **Prof. Gabriele Macho** gave a talk at the **[7th International Palaeontological Congress (IPC7)](https://ipc7.site/)** in Cape Town 🇿🇦, titled *"An eco-evolutionary dynamics approach to explain early hominin diversity in southern Africa."*
+On 3 December, PLIODIS PI **Gabriele Macho** gave a talk at the **[7th International Palaeontological Congress (IPC7)](https://ipc7.site/)** in Cape Town 🇿🇦, titled *"An eco-evolutionary dynamics approach to explain early hominin diversity in southern Africa."*
 
 <figure>
   <img src="/assets/images/news/IPC7/Macho_talk.png" alt="Gabriele Macho giving the talk at IPC7" style="max-width: 800px; display: block; margin: 0 auto;">
